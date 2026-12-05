@@ -16,7 +16,7 @@
          register GitHubActionsTestLogger.MtpIntegration as a Microsoft.Testing.Platform builder hook and
          xunit v3 generates a SelfRegisteredExtensions.cs naming that type, so without `compile` the build
          fails with CS0400 pointing at obj/. -->
-    <PackageReference Include="GitHubActionsTestLogger" Version="3.0.5">
+    <PackageReference Include="GitHubActionsTestLogger" Version="3.0.6">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>compile; runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
